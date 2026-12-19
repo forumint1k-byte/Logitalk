@@ -129,7 +129,7 @@ class MainWindow(CTk):
         center_win(self, 860, 500)
         self.title("LogiTalk")
 
-        self.username = "Artem"
+        self.username = "John"
         self.theme = "Dark"
         self.status = "Online"
         self.avatar_b64 = ""
